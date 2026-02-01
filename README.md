@@ -31,7 +31,7 @@ python Main.py --gpu=0 --N_dec=6 --d_model=128 --code_type=BCH --code_n=31--code
 
 ```
 @inproceedings{
-Park2025Efficientmpt,
+Park2026Efficientmpt,
 title={Efficient Message-Passing Transformer for Error Correcting Codes},
 author={Seong-Joon Park and Taewoo Park and Hee-Youl Kwak and Sang-Hyo Kim and Yongjune Kim and Jong-Seon No},
 booktitle={The Fourteenth International Conference on Learning Representations},
